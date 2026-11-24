@@ -34,3 +34,18 @@
 - 브라우저 캐시 강제 갱신을 위해 `index.html` 내 스크립트 버전 쿼리(`?v=0409`) 적용.
 - `resetTransitionState`에 `transition: none`을 추가하여 뒤로가기 시 딜레이 없는 화면 복구 구현.
 - `pageshow`, `load`, `DOMContentLoaded` 모든 단계에서 초기화 보장.
+
+## [2026-04-13] maint | 명칭 변경 및 404 오류 수정
+- `GameMaker` → `Game Creator`, `AppMaker` → `App Creator`로 명칭 변경 및 관련 파일/코드 업데이트.
+- `novel_1`, `novel_2` 페이지 404 오류 해결을 위한 `firebase.json` Rewrite 설정 및 리소스 경로 수정.
+
+## [2026-04-13] deploy | 서버 배포 완료
+- Firebase Hosting 배포 완료 (Hosting 전용).
+- 소설 페이지 접근성 개선 및 명칭 변경 사항 실서버 반영.
+
+
+
+## [2026-11-09] sync | Windows 작업 환경과 Git 동기화 점검
+- origin/main과 최신 일치 확인. 기존 wiki/log.md 수정 보존.
+- 추적 경로의 Windows 금지 문자·예약 이름·대소문자 충돌 없음. macOS 메타데이터는 로컬 백업 격리 및 로컬 제외 처리.
+- 작업 전 백업: `Codex/sync-backups/20261109-180921` (Documents 기준). 자동 커밋·푸시 없음.
